@@ -1,0 +1,8 @@
+CHECK,ISSUE_COUNT,NOTES
+Missing transaction ID,0,Investigate missing IDs.
+Duplicate transaction ID,0,IDs should be unique.
+Invalid date,0,Review unparsed dates.
+Invalid/missing amount,0,Review amount conversion.
+Zero/negative amount,0,Confirm source convention.
+Uncategorised,96,Review category assignments.
+Invalid transaction type,0,"Expected Income, Expense, Refund."
