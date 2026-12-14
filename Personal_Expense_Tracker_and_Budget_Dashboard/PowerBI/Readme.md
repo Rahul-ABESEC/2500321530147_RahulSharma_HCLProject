@@ -1,34 +1,35 @@
-# 📊 Personal Expense Tracker & Budget Dashboard
+# 📊 Power BI – Personal Expense Tracker Dashboard
 
 ## 📌 Project Overview
 
-The **Personal Expense Tracker & Budget Dashboard** is an analytics project designed to help individuals understand, monitor, and analyze their personal expenses through interactive Power BI visualizations.
+This folder contains the Power BI component of the **Personal Expense Tracker & Budget Dashboard** project.
 
-The project combines SQL and Power BI to organize expense-related data and present meaningful insights that support better financial awareness and budget management.
+The dashboard is designed to transform expense-related data into meaningful visual insights, helping individuals understand their spending patterns and monitor their financial activities.
 
-## 🎯 Project Objectives
+Power BI is used to create interactive reports and visualizations that make financial data easier to understand.
 
-- Analyze personal spending patterns.
-- Monitor expenses across different categories.
-- Understand monthly expenditure trends.
-- Identify major spending areas.
+## 🎯 Objectives
+
+- Visualize personal expenditure patterns.
+- Analyze category-wise expenses.
+- Understand monthly spending trends.
+- Identify major expense categories.
+- Present financial information through interactive dashboards.
 - Support better budgeting and financial decision-making.
 
-## 🛠️ Technologies Used
+## 🛠️ Tools & Technologies
 
-- **Power BI:** Interactive dashboard development and data visualization.
-- **SQL (Oracle):** Database queries and data management.
-- **Excel / CSV:** Data storage and handling.
+- **Microsoft Power BI Desktop:** Dashboard development and visualization.
+- **Oracle SQL:** Database queries and data management.
+- **CSV / Excel:** Data handling and storage.
 
-## 📂 Project Structure
+## 📂 Folder Structure
 
 ```text
 PowerBI/
 │
 ├── POWERBI.IMG/
 │   └── Dashboard screenshots
-│
-├── Expense_Tracker.sql
 │
 ├── hcl powerbi.pbix
 │
@@ -39,28 +40,42 @@ PowerBI/
 
 Dashboard screenshots are available in the `POWERBI.IMG` folder.
 
+<!-- Add your actual screenshot filename below -->
+![Power BI Dashboard](POWERBI.IMG/dashboard.png)
+
 ## 📁 Project Files
 
-| File | Description |
+| File / Folder | Description |
 |---|---|
-| `hcl powerbi.pbix` | Power BI dashboard file |
-| `Expense_Tracker.sql` | SQL queries used in the project |
-| `POWERBI.IMG/` | Dashboard screenshots |
+| `hcl powerbi.pbix` | Power BI dashboard project file |
+| `POWERBI.IMG/` | Dashboard screenshots and output images |
+| `README.md` | Project documentation |
 
-## 🚀 How to Explore the Project
+## 🚀 How to Open the Dashboard
 
-1. Clone or download this repository.
-2. Navigate to the `PowerBI` folder.
-3. Download `hcl powerbi.pbix`.
-4. Open the file using Microsoft Power BI Desktop.
-5. Explore the dashboard and its visualizations.
+1. Download the `hcl powerbi.pbix` file.
+2. Install Microsoft Power BI Desktop.
+3. Open the downloaded PBIX file.
+4. Explore the available dashboard pages and visualizations.
 
-## 🎓 Project Category
+## 🔍 Key Focus Areas
+
+- Expense distribution.
+- Spending trends.
+- Category-wise expenditure.
+- Financial data visualization.
+- Budget monitoring and analysis.
+
+## 🎓 Project Information
+
+**Project:** Personal Expense Tracker & Budget Dashboard
 
 **Domain:** Data Analytics & Business Intelligence
+
+**Tool:** Microsoft Power BI
 
 **Project Type:** Individual Analytics Project
 
 ---
 
-*Developed as part of a Personal Expense Tracker and Budget Dashboard project.*
+*Part of an end-to-end Personal Expense Tracker & Budget Dashboard project.*
